@@ -1,0 +1,18 @@
+# Example stencil-tile configuration. All coordinates are in millimeters.
+tile: { width_mm: 450, height_mm: 450 }
+min_distance_mm: 3
+shapes: [circle.svg, star.svg]
+placements:
+  - shape: circle.svg
+    x_mm: 225
+    y_mm: 225
+  - shape: star.svg
+    x_mm: 60
+    y_mm: 60
+    rotate_deg: 15
+    scale: 0.8
+  # Crosses the left tile edge and wraps around to the right edge:
+  - shape: circle.svg
+    x_mm: 10
+    y_mm: 225
+    scale: 0.5
