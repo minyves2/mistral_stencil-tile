@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stencil-tile"
+version = "0.1.0"
+description = "Seamless SVG tile generator for stencil cutters"
+requires-python = ">=3.10"
+dependencies = [
+  "shapely>=2.0",
+  "svgelements>=1.9",
+  "PyYAML>=6.0",
+]
+
+[project.scripts]
+stencil-tile = "stencil_tile.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
